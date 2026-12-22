@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AkilliOgrenciYonetimSistemi.Business/AkilliOgrenciYonetimSistemi.Business.csproj" />
+  <Project Path="AkilliOgrenciYonetimSistemi.DataAccess/AkilliOgrenciYonetimSistemi.DataAccess.csproj" />
+  <Project Path="AkilliOgrenciYonetimSistemi.Entities/AkilliOgrenciYonetimSistemi.Entities.csproj" />
+  <Project Path="killiOgrenciYonetimSistemi.UI/AkilliOgrenciYonetimSistemi.UI.csproj" />
+</Solution>
