@@ -73,4 +73,5 @@ Uygulamayı kaynak koddan bağımsız olarak tek bir klasörde derlemek için:
 dotnet publish killiOgrenciYonetimSistemi.UI -c Release -o ./Yayin
 
 İşlem tamamlandığında Yayin/ klasörü içindeki AkilliOgrenciYonetimSistemi.UI.exe dosyası ile uygulama doğrudan çalıştırılabilir.
+
 Geliştirici : Feleknaz Sanli
