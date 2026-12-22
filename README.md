@@ -43,7 +43,7 @@ KampusAI/
 ├── akilli_ogrenci.db                         # Örnek veriler içeren yerel SQLite veritabanı
 ├── .gitignore                                # Derleme ve yayın çıktıları için yok sayma kuralları
 └── README.md                                 # Proje dokümantasyonu
-
+``` 
 Gereksinimler
 Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdakilerin kurulu olması gerekir:
 • Windows 10 / 11 (WinForms arayüzü için)
